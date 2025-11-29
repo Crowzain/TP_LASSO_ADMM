@@ -1,0 +1,21 @@
+Documentation LASSO via ADMM:
+
+__main.py__
+
+python . --Help             : affichage de cette aide
+python . -h                 : raccourci de . -Help
+
+
+python . -A [file] -b [file]      : exécution de l'algorithme avec la matrice A et le vecteur b
+python . --dataset=[file]         : exécution de l'algorithme avec un fichier dont la dernière colonne correspond au vecteur b
+python . -d [file]                : raccourci de . --dataset=[file]
+python . --regularisation=[value] : terme de régularisation de ADMM utilisé pour l'algorithme
+python . -r [value]               : raccourci de . --regularisation=[value]
+python . --lambda=[value]         : terme de régularisation de l1 utilisé pour l'algorithme
+python . -l [value]               : raccourci de . --lambda=[value]
+python . --sparse=[value]         : si l'algorithme utilise des matrices creuses
+python . -s [file]                : raccourci de . --sparse=[value]
+python . --evolution_it=[output]  : évolution du nombre d'itérations de l'algorithme pour r dans [1, 10]
+python . --evolution_res=[output] : évolution du résidu dans output
+python . --profile                : profilage de l'algorithme (sortie dans un fichier .txt)
+python . -p                       : raccourci de . --profile
